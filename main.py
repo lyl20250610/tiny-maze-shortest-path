@@ -1,7 +1,7 @@
 import os
-i=os.getenv('MAKEFUN_INPUT_DIR','/input');T=os.listdir(i)[0];y=open(os.getenv('MAKEFUN_OUTPUT_DIR','/output')+'/'+T[:-2]+'out','w');x=open(i+'/'+T).read().split()[1:]
-while x:
- _=int(x[0]);w=int(x[1])+1;h='#'.join(x[2:2+_]);x=x[2+_:];o={h.index('S')};e=h.index('E');v=o;d=0
- while e not in o and o:
-  o={n for a in o for n in(a-1,a+1,a-w,a+w)if -1<n<len(h)and h[n]!='#'}-v;v|=o;d+=1
- print(d if e in o else-1,file=y)
+d=os.getenv('MAKEFUN_INPUT_DIR','/input');n=os.listdir(d)[0];s=open(os.getenv('MAKEFUN_OUTPUT_DIR','/output')+'/'+n[:-2]+'out','w');t=open(d+'/'+n).read().split()[1:]
+while t:
+ r=int(t[0]);c=int(t[1])+1;m='#'.join(t[2:2+r]);t=t[2+r:];b={m.index('S')};z=m.index('E');u=b;k=0
+ while z not in b and b:
+  b={j for p in b for j in(p+1,p-1,p+c,p-c)if -1<j<len(m)and m[j]!='#'}-u;u|=b;k+=1
+ print(k if z in b else-1,file=s)
